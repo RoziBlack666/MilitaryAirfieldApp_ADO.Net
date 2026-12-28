@@ -17,12 +17,13 @@ connection.Open();
 
 ## Как подключить свою базу данных
 
-Откройте файл `DbConnectionFactory.cs`. В текущей версии строка подключения объявлена так:
+Откройте файл `DbConnectionFactory.cs`. В текущей версии строка подключения объявлена с комментариями так:
 
 ```csharp
-private const string ConnectionString =
-    @"Server=DESKTOP-IH8RIDT\SQLEXPRESS;Database=MilitaryAirfield;Integrated Security=True;TrustServerCertificate=True;";
-```
+//если имя сервера .\SQLEXPRESS, строка подключения будет выглядеть так:
+//private static readonly string ConnectionString = @"Server=.\SQLEXPRESS;Database=MilitaryAirfieldDb;Integrated Security=True;TrustServerCertificate=True;";
+//если используется LocalDB, то:
+private static readonly string ConnectionString = @"Server=(localdb)\MSSQLLocalDB;Database=MilitaryAirfieldDb;Integrated Security=True;TrustServerCertificate=True;";```
 
 Замените значения на параметры своего SQL Server.
 
