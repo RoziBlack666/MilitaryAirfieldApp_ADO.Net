@@ -28,7 +28,7 @@ private static readonly string ConnectionString =
     @"Server=(localdb)\MSSQLLocalDB;Database=MilitaryAirfieldDb;Integrated Security=True;TrustServerCertificate=True;";
 ```
 
-Замените значения на параметры своего SQL Server.
+Необходимо заменить значения на параметры своего SQL Server.
 
 ### 1. Узнайте имя сервера
 
