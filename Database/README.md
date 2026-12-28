@@ -123,9 +123,10 @@ EXEC GetPilotFlightTotals;
 ```csharp
 using var connection = DbConnectionFactory.CreateConnection();
 using var command = new SqlCommand(
-    """SELECT PilotID, FullName 
-         FROM Pilots 
-         WHERE RankName = @RankName;
+    """
+    SELECT PilotID, FullName 
+    FROM Pilots 
+    WHERE RankName = @RankName;
     """, connection);
 
 command.Parameters.Add("@RankName", SqlDbType.NVarChar, 80).Value = rankName;
