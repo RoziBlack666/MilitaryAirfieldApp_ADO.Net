@@ -21,9 +21,11 @@ connection.Open();
 
 ```csharp
 //если имя сервера .\SQLEXPRESS, строка подключения будет выглядеть так:
-//private static readonly string ConnectionString = @"Server=.\SQLEXPRESS;Database=MilitaryAirfieldDb;Integrated Security=True;TrustServerCertificate=True;";
+//private static readonly string ConnectionString = 
+//  @"Server=.\SQLEXPRESS;Database=MilitaryAirfieldDb;Integrated Security=True;TrustServerCertificate=True;";
 //если используется LocalDB, то:
-private static readonly string ConnectionString = @"Server=(localdb)\MSSQLLocalDB;Database=MilitaryAirfieldDb;Integrated Security=True;TrustServerCertificate=True;";
+private static readonly string ConnectionString = 
+    @"Server=(localdb)\MSSQLLocalDB;Database=MilitaryAirfieldDb;Integrated Security=True;TrustServerCertificate=True;";
 ```
 
 Замените значения на параметры своего SQL Server.
