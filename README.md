@@ -61,7 +61,7 @@ MilitaryAirfieldApp/
 
 ## Установка и запуск
 
-1. Склонируйте репозиторий или скачайте его архив и откройте `MilitaryAirfieldApp.sln` в Visual Studio.
+1. Скопируйте репозиторий или скачайте его архив и откройте `MilitaryAirfieldApp.sln` в Visual Studio.
 2. Убедитесь, что служба SQL Server запущена и у вашей учётной записи есть право создавать базу данных (на этапе первоначальной настройки).
 3. Откройте в SSMS файл `Database/SQLQueryForCreateDataBase.sql`, проверьте имя экземпляра сервера при необходимости и выполните скрипт. Он создаёт базу `MilitaryAirfield` и таблицы `Pilots`, `Aircraft`, `Flights`.
 4. При необходимости выполните `Database/SQLQueryForAddTextData.sql`, чтобы добавить демонстрационные записи.
