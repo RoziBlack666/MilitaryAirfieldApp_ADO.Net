@@ -1,5 +1,4 @@
-﻿
-namespace MilitaryAirfieldApp.Models
+﻿namespace MilitaryAirfieldApp.Models
 {
     public class Aircraft
     {
